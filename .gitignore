@@ -32,3 +32,7 @@ result
 # 临时文件
 *.tmp
 .DS_Store
+
+# Windows Zone Identifier
+*Zone.Identifier
+*Zone.Identifier:*
