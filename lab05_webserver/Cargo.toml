@@ -1,0 +1,21 @@
+[package]
+name = "lab05-webserver"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+esp-idf-sys = { workspace = true }
+esp-idf-hal = { workspace = true }
+esp-idf-svc = { workspace = true }
+log = { workspace = true }
+anyhow = { workspace = true }
+embedded-svc = { workspace = true }
+heapless = "0.8"
+
+[[bin]]
+name = "lab05-webserver"
+harness = false
+
+[build-dependencies]
+embuild = { workspace = true }
+anyhow = { workspace = true }

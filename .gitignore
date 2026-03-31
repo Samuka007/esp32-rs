@@ -1,0 +1,34 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+build/
+
+# IDE
+# .vscode/ 保留 VS Code 配置
+.idea/
+*.swp
+*.swo
+*~
+
+# Nix
+.direnv/
+.envrc
+result
+
+# ESP 工具链
+.export-esp.sh
+
+# 编译输出
+*.bin
+*.elf
+*.map
+
+# 临时文件
+*.tmp
+.DS_Store

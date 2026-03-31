@@ -1,0 +1,38 @@
+[workspace]
+members = ["lab05_webserver", "lab05_chatterbox", "lab05_gps"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+repository = "https://github.com/yourusername/esp32-lab05"
+
+[workspace.dependencies]
+# ESP32 核心依赖 - 使用兼容版本
+esp-idf-sys = { version = "0.36", features = ["binstart"] }
+esp-idf-hal = "0.45"
+esp-idf-svc = "0.50"
+
+# 日志和错误处理
+log = "0.4"
+anyhow = "1"
+
+# 嵌入式抽象层
+embedded-svc = "0.28"
+embedded-hal = "1.0"
+
+# GPS NMEA 解析（GPS 项目使用）
+nmea = { version = "0.6", default-features = false, features = ["std"] }
+
+# 构建依赖
+embuild = { version = "0.32", features = ["espidf"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+
+[profile.dev]
+opt-level = 0
+lto = "off"

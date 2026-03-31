@@ -1,0 +1,19 @@
+[build]
+target = "xtensa-esp32-espidf"
+
+[target.xtensa-esp32-espidf]
+linker = "ldproxy"
+runner = "espflash flash --monitor"
+
+[env]
+# ESP-IDF 版本
+ESP_IDF_VERSION = "v5.2"
+# 原生构建（不通过 esp-idf-sys 下载 ESP-IDF）
+ESP_IDF_TOOLS_INSTALL_DIR = "global"
+# SDK 配置路径
+SDKCONFIG_DEFAULTS = "sdkconfig.defaults"
+# MCU 类型
+MCU = "esp32"
+
+[unstable]
+build-std = ["std", "panic_abort"]

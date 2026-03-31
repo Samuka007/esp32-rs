@@ -1,0 +1,20 @@
+[package]
+name = "lab05-chatterbox"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+esp-idf-sys = { workspace = true }
+esp-idf-hal = { workspace = true }
+esp-idf-svc = { workspace = true }
+log = { workspace = true }
+anyhow = { workspace = true }
+embedded-svc = { workspace = true }
+
+[[bin]]
+name = "lab05-chatterbox"
+harness = false
+
+[build-dependencies]
+embuild = { workspace = true }
+anyhow = { workspace = true }
